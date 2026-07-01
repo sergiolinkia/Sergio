@@ -1,0 +1,6 @@
+{
+  "name": "Blank Canvas",
+  "description": "A beautiful, minimalist, distraction-free digital canvas and writing pad for clear thinking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

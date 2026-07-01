@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Custom grid patterns and background styles */
+.grid-bg-light {
+  background-color: #fbfbfa;
+  background-image: 
+    radial-gradient(#e5e5e0 1px, transparent 1px), 
+    radial-gradient(#e5e5e0 1px, #fbfbfa 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.grid-bg-dark {
+  background-color: #121211;
+  background-image: 
+    radial-gradient(#262624 1px, transparent 1px), 
+    radial-gradient(#262624 1px, #121211 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2e2df;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d1d1cc;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #2a2a28;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #3a3a38;
+}
+
